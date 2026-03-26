@@ -3,6 +3,7 @@ GOALS
 
 Champlain College  •  Spring 2026
 
+Short term
 
 Ask More Questions in Class
 Engage actively — curiosity drives deeper understanding.
@@ -31,7 +32,7 @@ Stop procrastination
 
 
 
-
+Long term
 
 
 
