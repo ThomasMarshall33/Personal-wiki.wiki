@@ -1,0 +1,1 @@
+working on what works best for me when it comes to academic as well as procrastanation it helps to work with joe meeting to help me make my self do the work i say i want to do i also enjoy documentation and keeping my shit organzied helps me dial in 
