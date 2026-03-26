@@ -1,5 +1,8 @@
 ### Pages
 - [[Home]]
+- [[Working on right now]]
   - [[Academic & Professional Goals]]
   - [[Home lab set up ideas and steps t...]]
   - [[Raspberry Pi]]
+  - [[What Ive Learning]]
+ 
