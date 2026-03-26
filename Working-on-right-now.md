@@ -1,0 +1,1 @@
+Currently working on github and expandign it as well as keeping up with my joe meetings also i am gonna fix my old githubs asap such as old sys and reveiw work from sys 265
