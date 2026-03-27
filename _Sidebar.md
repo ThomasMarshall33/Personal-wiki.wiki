@@ -7,6 +7,8 @@
   - [[Academic & Professional Goals]]
   - [[Home lab set up ideas and steps t...]]
   - [[Raspberry Pi]]
-  - [[What Ive Learning]]
+  - [[What I've Learning]]
+  - [[System Administrator]]
+  - [[Website Security]]
  
  
