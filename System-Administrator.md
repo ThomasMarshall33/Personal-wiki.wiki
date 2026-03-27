@@ -1,4 +1,7 @@
-## Powershell For SysAdmins
+## Powershell For SysAdmins book notes
+* https://learning-oreilly-com.cobalt.champlain.edu/library/view/powershell-for-sysadmins/9781098122638/xhtml/ch01.xhtml#ch1lev4 (book link) 
+
+---
 * Powershell refers to two diffrent things one a command line shell and the other a scripting langauge 
 
 * Used to automate thigns like restarting 100 servers at once or building a complete automation system that controllels data center 
@@ -18,3 +21,4 @@
 * If these results are too narrow for you, you also can use Noun without the Verb parameter
 
 <img width="653" height="227" alt="Screenshot 2026-03-27 at 3 08 55 PM" src="https://github.com/user-attachments/assets/5228cc29-46f1-48d6-906f-b6c76865dc11" />
+
