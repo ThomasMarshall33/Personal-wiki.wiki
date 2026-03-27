@@ -1,5 +1,5 @@
 ## Powershell For SysAdmins book notes
-* https://learning-oreilly-com.cobalt.champlain.edu/library/view/powershell-for-sysadmins/9781098122638/xhtml/ch01.xhtml#ch1lev4 (book link) 
+* [Book Link](https://learning-oreilly-com.cobalt.champlain.edu/library/view/powershell-for-sysadmins/9781098122638/xhtml/ch01.xhtml#ch1lev4) 
 
 ---
 * Powershell refers to two diffrent things one a command line shell and the other a scripting langauge 
