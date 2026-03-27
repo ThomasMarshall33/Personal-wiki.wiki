@@ -1,5 +1,8 @@
 # GitHub Markdown Cheat Sheet
 
+## links 
+[whatever you want it to say](the actual URL)
+
 ## Headings
 - `#` H1 (biggest)
 - `##` H2
