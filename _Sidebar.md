@@ -1,6 +1,7 @@
 ### Pages
 - [[Home]]
 - [[important links]]
+- [[books]]
 - [[Working on right now]]
 - [[Joe meeting notes and topics]]
   - [[Academic & Professional Goals]]
