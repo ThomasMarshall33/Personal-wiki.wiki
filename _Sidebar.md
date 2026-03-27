@@ -1,4 +1,5 @@
 ### Pages
+- [[GitHub cheat sheet]]
 - [[Home]]
 - [[important links]]
 - [[books]]
