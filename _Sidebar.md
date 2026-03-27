@@ -1,6 +1,6 @@
 ### Pages
-- [[GitHub cheat sheet]]
 - [[Home]]
+- [[GitHub cheat sheet]]
 - [[important links]]
 - [[books]]
 - [[Working on right now]]
