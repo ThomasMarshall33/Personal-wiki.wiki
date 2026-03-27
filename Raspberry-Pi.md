@@ -10,3 +10,4 @@ I want to first follow the guide this pi came with dn do everything it list's th
 -retro gaming 
 -network defense to penetration testing
 -vpn
+- a cloud storgae on pi that is storage for homelab 
