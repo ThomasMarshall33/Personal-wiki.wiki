@@ -6,3 +6,4 @@ https://learning-oreilly-com.cobalt.champlain.edu/home/
 https://www.linkedin.com/jobs/
 
 ## cisco packet tracer courses
+https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US
