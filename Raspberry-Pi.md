@@ -3,8 +3,10 @@ I want to first follow the guide this pi came with dn do everything it list's th
 --colaborators i want
 -ben
 -colin
--lammey
--jacob
-
+ 
 
 -first follow guide -unknown goals rn and pernsoal labs
+-ad blocker 
+-retro gaming 
+-network defense to penetration testing
+-vpn
