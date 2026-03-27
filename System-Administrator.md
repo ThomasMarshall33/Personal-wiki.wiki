@@ -22,3 +22,8 @@
 
 <img width="653" height="227" alt="Screenshot 2026-03-27 at 3 08 55 PM" src="https://github.com/user-attachments/assets/5228cc29-46f1-48d6-906f-b6c76865dc11" />
 
+* you can use the Name parameter instead and specify the entire command name
+
+<img width="653" height="167" alt="Screenshot 2026-03-27 at 3 23 12 PM" src="https://github.com/user-attachments/assets/0c5cf494-7303-451b-ac2b-60945bf470c7" />
+
+
