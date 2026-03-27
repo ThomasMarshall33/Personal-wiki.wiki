@@ -1,5 +1,7 @@
-Possibly talking about meeting over summer virtually also seeing his thoughts on ideas of a new encryption mehtod evn if its super simple i just need to think of how also ai agent in enviorment
 
 # summer virt meeting
+-meeting over sumer virtual to share progress 
 # show projects i have ideas on 
-# 
+-pi
+-home lab
+#show git hub shit
