@@ -4,6 +4,7 @@ I want to first follow the guide this pi came with dn do everything it list's th
 -ben
 -colin
  
+-https://pi-hole.net/
 
 -first follow guide -unknown goals rn and pernsoal labs
 -ad blocker 
